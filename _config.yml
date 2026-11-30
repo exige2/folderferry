@@ -1,0 +1,8 @@
+title: Folder Ferry
+description: スマホの写真・フォルダを NAS・サーバーへ同期するアプリ / Sync your phone's photos and folders with your NAS
+lang: ja
+# GitHub Pages の既定のテーマ（変更してもかまいません）
+theme: jekyll-theme-primer
+# このファイル自体と README は公開しない
+exclude:
+  - README.md
